@@ -77,7 +77,7 @@ form.addEventListener("submit", (e) => {
   if (!telOk) return tel.focus();
 
   const message =
-    `Bonjour, je souhaite un devis de nettoyage.\n\n` +
+    `Bonjour KKMS, je souhaite un devis de nettoyage.\n\n` +
     `• Nom : ${nom.value.trim()}\n` +
     `• Téléphone : ${tel.value.trim()}\n` +
     `• Type de locaux : ${form.type.value}\n` +
